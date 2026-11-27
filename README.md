@@ -1,1 +1,3 @@
-teste comit
+# Trabalho Final de Lógica
+
+Em progresso.
