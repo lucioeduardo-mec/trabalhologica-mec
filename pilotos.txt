@@ -1,0 +1,22 @@
+1;Lando Norris;1;McLaren
+2;Oscar Piastri;81;McLaren
+3;Kimi Antonelli;12;Mercedes
+4;George Russell;63;Mercedes
+5;Max Verstappen;3;Red Bull
+6;Isack Hadjar;6;Red Bull
+7;Charles Leclerc;16;Ferrari
+8;Lewis Hamilton;44;Ferrari
+9;Alexander Albon;23;Williams
+10;Carlos Sainz;55;Williams
+11;Liam Lawson;30;Racing Bulls
+12;Arvid Lindblad;41;Racing Bulls
+13;Fernando Alonso;14;Aston Martin
+14;Lance Stroll;18;Aston Martin
+15;Esteban Ocon;31;Haas
+16;Oliver Bearman;87;Haas
+17;Gabriel Bortoleto;5;Audi
+18;Nico Hulkenberg;27;Audi
+19;Pierre Gasly;10;Alpine
+20;Franco Colapinto;43;Alpine
+21;Sergio Perez;11;Cadillac
+22;Valtteri Bottas;77;Cadillac
