@@ -102,7 +102,6 @@ void buscarPiloto() {
             encontrou = 1;
         }
     }
-
     if (encontrou == 0) {
         printf("Piloto nao encontrado!\n");
     }
@@ -169,7 +168,6 @@ void excluirPiloto() {
     scanf("%d", &id);
 
     for (i = 0; i < quantidade; i++) {
-
         if (pilotos[i].id == id) {
 
             encontrou = 1;
