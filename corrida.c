@@ -20,17 +20,17 @@ void realizarCorrida() {
     int pos;
 
     if (totalCorridas >= 100) {
-        printf("Limite de corridas atingido!\n");
+        printf("Atingiu limites de corridas!\n");
         return;
     }
     if (quantidade < 10) {
-        printf("Necessario ter pelo menos 10 pilotos cadastrados!\n");
+        printf("Necessario ter no minimo 10 pilotos cadastrados!\n");
         return;
     }
 
     printf("\n--- REALIZAR CORRIDA ---\n");
     printf("Pilotos disponiveis: %d\n", quantidade);
-    printf("Digite a quantidade de participantes (10 a %d): ", quantidade);
+    printf("Digite a quantidade de pilotos participantes (10 a %d): ", quantidade);
     scanf("%d", &qtdParticipantes);
 
     if (qtdParticipantes < 10 || qtdParticipantes > quantidade) {
@@ -88,7 +88,7 @@ void listarCorridas() {
     int idBuscado;
     int achou;
 
-    printf("\n--- RESULTADOS DAS CORRIDAS ---\n");
+    printf("\n--- RESULTADOS  GERAL DAS CORRIDAS ---\n");
 
     if (totalCorridas == 0) {
         printf("Nenhuma corrida realizada!\n");
