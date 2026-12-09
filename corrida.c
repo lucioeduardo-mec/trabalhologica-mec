@@ -174,10 +174,10 @@ void classificacaoGeral() {
             }
         }
     }
-    printf("\n======= CLASSIFICACAO GERAL ========\n");
+    printf("\n====== CLASSIFICACAO GERAL =======\n");
     for (i = 0; i < quantidade; i++) {
         k = indices[i];
-        printf("%do lugar - %s | Carro %d | %d pontos\n",
+        printf("%d° lugar - %s | Carro %d | %d pontos\n",
                i + 1,
                pilotos[k].nome,
                pilotos[k].numero,
