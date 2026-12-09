@@ -174,4 +174,3 @@ Além do auxílio didático, as ferramentas de IA também foram utilizadas em po
 Todas as sugestões e soluções fornecidas pelas ferramentas foram analisadas e, quando consideradas adequadas, adaptadas e incorporadas ao projeto pelos integrantes.
 
 O uso dessas ferramentas teve como objetivo facilitar o desenvolvimento, superar dificuldades técnicas, melhorar o funcionamento do sistema e ampliar o aprendizado dos integrantes durante a realização do trabalho.
->>>>>>> 86503e5 (Atualiza documentação do projeto)
