@@ -173,7 +173,6 @@ void excluirPiloto() {
         if (pilotos[i].id == id) {
 
             encontrou = 1;
-
             printf("Deseja excluir esse piloto? (1-Sim / 2-Nao): ");
 
             int opcao;
@@ -181,15 +180,14 @@ void excluirPiloto() {
 
             if (opcao == 1) {
 
-                for (j = i; j < quantidade - 1; j++) {
-                    pilotos[j] = pilotos[j + 1];
-                }
+            for (j = i; j < quantidade - 1; j++) {
+                pilotos[j] = pilotos[j + 1];
+             }
 
-                quantidade--;
+            quantidade--;
 
-                salvarPilotos();
-
-                printf("Piloto excluido!\n");
+            salvarPilotos();
+            printf("Piloto excluido!\n");
             }
         }
     }

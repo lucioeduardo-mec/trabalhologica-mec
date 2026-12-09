@@ -23,7 +23,6 @@ void realizarCorrida() {
         printf("Limite de corridas atingido!\n");
         return;
     }
-
     if (quantidade < 10) {
         printf("Necessario ter pelo menos 10 pilotos cadastrados!\n");
         return;
@@ -49,7 +48,6 @@ void realizarCorrida() {
         indices[i] = indices[j];
         indices[j] = aux;
     }
-
     if (totalCorridas == 0) {
         corridas[totalCorridas].id = 1;
     } else {
@@ -79,9 +77,7 @@ void realizarCorrida() {
                pilotos[pos].nome,
                corridas[totalCorridas].resultados[i].pontos);
     }
-
     totalCorridas++;
-
     salvarCorridas();
 }
 
@@ -98,7 +94,6 @@ void listarCorridas() {
         printf("Nenhuma corrida realizada!\n");
         return;
     }
-
     for (i = 0; i < totalCorridas; i++) {
         printf("\n=== CORRIDA %d ===\n", corridas[i].id);
 
@@ -115,7 +110,6 @@ void listarCorridas() {
                     achou = 1;
                 }
             }
-
             if (achou == 0) {
                 printf("%do lugar - ID %d (%d pts)\n",
                        corridas[i].resultados[j].posicao,
@@ -130,11 +124,9 @@ void excluirTodasCorridas() {
     totalCorridas = 0;
     limparArquivoCorridas();
 }
-
 int pilotoExisteEmCorrida(int id) {
     int i;
     int j;
-
     for (i = 0; i < totalCorridas; i++) {
         for (j = 0; j < corridas[i].quantidadeResultados; j++) {
             if (corridas[i].resultados[j].idPiloto == id) {
@@ -144,4 +136,51 @@ int pilotoExisteEmCorrida(int id) {
     }
 
     return 0;
+}
+
+void classificacaoGeral() {
+
+    int pontos[100] = {0};
+    int indices[100];
+    int i, j, k;
+    int auxPontos, auxIndice;
+    if (quantidade == 0) {
+        printf("\nNenhum piloto cadastrado!\n");
+        return;
+    }
+    if (totalCorridas == 0) {
+        printf("\nNenhuma corrida realizada!\n");
+        return;
+    }
+    for (i = 0; i < quantidade; i++) {
+        indices[i] = i;
+    }
+    for (i = 0; i < totalCorridas; i++) {
+        for (j = 0; j < corridas[i].quantidadeResultados; j++) {
+            for (k = 0; k < quantidade; k++) {
+                if (pilotos[k].id == corridas[i].resultados[j].idPiloto) {
+                    pontos[k] += corridas[i].resultados[j].pontos;
+                }
+            }
+        }
+    }
+
+    for (i = 0; i < quantidade - 1; i++) {
+        for (j = i + 1; j < quantidade; j++) {
+            if (pontos[indices[j]] > pontos[indices[i]]) {
+                auxIndice = indices[i];
+                indices[i] = indices[j];
+                indices[j] = auxIndice;
+            }
+        }
+    }
+    printf("\n======= CLASSIFICACAO GERAL ========\n");
+    for (i = 0; i < quantidade; i++) {
+        k = indices[i];
+        printf("%do lugar - %s | Carro %d | %d pontos\n",
+               i + 1,
+               pilotos[k].nome,
+               pilotos[k].numero,
+               pontos[k]);
+    }
 }

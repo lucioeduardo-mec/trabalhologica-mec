@@ -12,7 +12,7 @@ typedef struct {
     Resultado resultados[100];
     int quantidadeResultados;
 } Corrida;
-
+void classificacaoGeral();
 void realizarCorrida();
 void listarCorridas();
 void excluirTodasCorridas();

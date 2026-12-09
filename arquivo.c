@@ -18,7 +18,7 @@ void carregarPilotos() {
     if (arquivo != NULL) {
 
         quantidade = 0;
-
+        
         while (fscanf(arquivo, "%d;%49[^;];%d;%29[^\n]\n",
         &pilotos[quantidade].id,
         pilotos[quantidade].nome,
@@ -27,7 +27,6 @@ void carregarPilotos() {
 
             quantidade++;
         }
-
         fclose(arquivo);
     }
 }
@@ -35,20 +34,16 @@ void carregarPilotos() {
 void salvarPilotos() {
 
     FILE *arquivo;
-
     arquivo = fopen("pilotos.txt", "w");
-
     if (arquivo != NULL) {
 
         for (int i = 0; i < quantidade; i++) {
-
             fprintf(arquivo, "%d;%s;%d;%s\n",
             pilotos[i].id,
             pilotos[i].nome,
             pilotos[i].numero,
             pilotos[i].equipe);
         }
-
         fclose(arquivo);
     }
 }
@@ -56,7 +51,6 @@ void salvarPilotos() {
 void limparArquivoPilotos() {
 
     FILE *arquivo;
-
     arquivo = fopen("pilotos.txt", "w");
 
     if (arquivo != NULL) {
@@ -78,14 +72,12 @@ void carregarCorridas() {
 
             for (i = 0; i < corridas[totalCorridas].quantidadeResultados; i++) {
                 fscanf(arquivo, "%d;%d;%d\n",
-                       &corridas[totalCorridas].resultados[i].idPiloto,
-                       &corridas[totalCorridas].resultados[i].posicao,
-                       &corridas[totalCorridas].resultados[i].pontos);
+                    &corridas[totalCorridas].resultados[i].idPiloto,
+                    &corridas[totalCorridas].resultados[i].posicao,
+                    &corridas[totalCorridas].resultados[i].pontos);
             }
-
             totalCorridas++;
         }
-
         fclose(arquivo);
     }
 }
