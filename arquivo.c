@@ -12,7 +12,6 @@ extern int quantidade;
 void carregarPilotos() {
 
     FILE *arquivo;
-
     arquivo = fopen("pilotos.txt", "r");
 
     if (arquivo != NULL) {
@@ -58,9 +57,9 @@ void limparArquivoPilotos() {
     }
 }
 void carregarCorridas() {
+
     FILE *arquivo;
     int i;
-
     arquivo = fopen("corridas.txt", "r");
 
     if (arquivo != NULL) {
