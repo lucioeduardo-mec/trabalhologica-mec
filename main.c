@@ -77,7 +77,7 @@ int main() {
                 limparArquivoPilotos();
                 excluirTodasCorridas();
 
-                printf("Todos os dados foram apagados!\n");
+                printf("Dados foram apagados!\n");
 
             } else {
                 printf("Operacao cancelada!\n");
